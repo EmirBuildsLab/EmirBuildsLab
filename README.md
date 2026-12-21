@@ -1,4 +1,4 @@
-<img align="right" width="144" src="./robot.png" alt="Emir Builds cardboard robot">
+<img src="./banner.jpg" width="100%" alt="Emir Builds — cardboard robot and a tabletop sorter sketch on the workbench">
 
 # Hi, I’m Emir 👋
 
